@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software version and the relevant data sources separately."
+type: software
+title: "AdductCascade: Precursor Charge and Adduct Assignment from Tandem Mass Spectra"
+version: "1.0.0rc1"
+license: MIT
+repository-code: "https://github.com/cyber4bit/AdductCascade"
+authors:
+  - name: "AdductCascade contributors"
+keywords:
+  - tandem mass spectrometry
+  - adduct annotation
+  - electrospray ionization
+  - metabolomics

@@ -1,0 +1,5 @@
+include CITATION.cff LICENSE README.md requirements-tested.txt
+recursive-include examples *.py
+recursive-include tests *.py
+recursive-include docs *.md
+global-exclude *.py[cod] *.pt *.bin *.npy *.npz *.pickle *.mgf *.msp
